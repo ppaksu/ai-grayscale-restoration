@@ -1,0 +1,139 @@
+{
+  "description": "BSD68 fixed first-N images, center 192x192 crop; not full official BSD68 score",
+  "source_manifest": "data/generated/BSD68/manifest.json",
+  "seed": 20261211,
+  "count": 20,
+  "levels": [
+    15,
+    25,
+    50
+  ],
+  "results": {
+    "15/DnCNN": {
+      "psnr_db": 31.1038,
+      "ssim": 0.89311,
+      "seconds": 0.0116,
+      "count": 20
+    },
+    "15/current recommended": {
+      "psnr_db": 31.1038,
+      "ssim": 0.89279,
+      "seconds": 0.0137,
+      "count": 20
+    },
+    "15/BM3D oracle": {
+      "psnr_db": 30.6674,
+      "ssim": 0.88279,
+      "seconds": 0.4969,
+      "count": 20
+    },
+    "15/Ultra estimated": {
+      "psnr_db": 31.0444,
+      "ssim": 0.89182,
+      "seconds": 0.5141,
+      "count": 20
+    },
+    "15/DRUNet oracle": {
+      "psnr_db": 31.3831,
+      "ssim": 0.90061,
+      "seconds": 0.0457,
+      "count": 20
+    },
+    "15/DRUNet estimated": {
+      "psnr_db": 31.1183,
+      "ssim": 0.88821,
+      "seconds": 0.0362,
+      "count": 20
+    },
+    "15/Restormer blind": {
+      "psnr_db": 30.3501,
+      "ssim": 0.86071,
+      "seconds": 0.1772,
+      "count": 20
+    },
+    "25/DnCNN": {
+      "psnr_db": 28.4395,
+      "ssim": 0.82827,
+      "seconds": 0.0113,
+      "count": 20
+    },
+    "25/current recommended": {
+      "psnr_db": 28.4679,
+      "ssim": 0.82764,
+      "seconds": 0.0133,
+      "count": 20
+    },
+    "25/BM3D oracle": {
+      "psnr_db": 27.9579,
+      "ssim": 0.80811,
+      "seconds": 0.4941,
+      "count": 20
+    },
+    "25/Ultra estimated": {
+      "psnr_db": 28.4296,
+      "ssim": 0.82644,
+      "seconds": 0.5175,
+      "count": 20
+    },
+    "25/DRUNet oracle": {
+      "psnr_db": 28.6899,
+      "ssim": 0.83658,
+      "seconds": 0.0445,
+      "count": 20
+    },
+    "25/DRUNet estimated": {
+      "psnr_db": 28.5705,
+      "ssim": 0.8282,
+      "seconds": 0.0364,
+      "count": 20
+    },
+    "25/Restormer blind": {
+      "psnr_db": 26.5054,
+      "ssim": 0.72295,
+      "seconds": 0.1731,
+      "count": 20
+    },
+    "50/DnCNN": {
+      "psnr_db": 24.6157,
+      "ssim": 0.69029,
+      "seconds": 0.0111,
+      "count": 20
+    },
+    "50/current recommended": {
+      "psnr_db": 24.7578,
+      "ssim": 0.69171,
+      "seconds": 0.0134,
+      "count": 20
+    },
+    "50/BM3D oracle": {
+      "psnr_db": 24.382,
+      "ssim": 0.67168,
+      "seconds": 0.499,
+      "count": 20
+    },
+    "50/Ultra estimated": {
+      "psnr_db": 24.8219,
+      "ssim": 0.6939,
+      "seconds": 0.5264,
+      "count": 20
+    },
+    "50/DRUNet oracle": {
+      "psnr_db": 24.8684,
+      "ssim": 0.69793,
+      "seconds": 0.0455,
+      "count": 20
+    },
+    "50/DRUNet estimated": {
+      "psnr_db": 24.7453,
+      "ssim": 0.68228,
+      "seconds": 0.0365,
+      "count": 20
+    },
+    "50/Restormer blind": {
+      "psnr_db": 20.2953,
+      "ssim": 0.44541,
+      "seconds": 0.1747,
+      "count": 20
+    }
+  }
+}

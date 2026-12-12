@@ -1,0 +1,40 @@
+{
+  "development": {
+    "DnCNN": {
+      "psnr_db": 30.559,
+      "ssim": 0.8228,
+      "seconds": 0.0109
+    },
+    "BM3D blind": {
+      "psnr_db": 30.462,
+      "ssim": 0.8258,
+      "seconds": 0.4786
+    },
+    "Ultra 50/50": {
+      "psnr_db": 30.7502,
+      "ssim": 0.8302,
+      "seconds": 0.4932
+    },
+    "ultra_wins_vs_both": 12,
+    "cases": 15
+  },
+  "challenge": {
+    "DnCNN": {
+      "psnr_db": 31.9985,
+      "ssim": 0.8751,
+      "seconds": 0.0106
+    },
+    "BM3D blind": {
+      "psnr_db": 31.8213,
+      "ssim": 0.8688,
+      "seconds": 0.4859
+    },
+    "Ultra 50/50": {
+      "psnr_db": 32.0829,
+      "ssim": 0.875,
+      "seconds": 0.4991
+    },
+    "ultra_wins_vs_both": 8,
+    "cases": 12
+  }
+}

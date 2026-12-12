@@ -1,0 +1,6 @@
+{
+  "Lena": {"path": "data/samples/Lena.raw", "width": 512, "height": 512},
+  "Pentagon": {"path": "data/samples/Pentagon.raw", "width": 512, "height": 512},
+  "Snow": {"path": "data/samples/Snow.raw", "width": 3136, "height": 2199},
+  "Public Square": {"path": "data/samples/publicSquare.raw", "width": 1101, "height": 1080}
+}

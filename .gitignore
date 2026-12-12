@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+c_baseline/baselines
+ai/checkpoints/*.pt
+ai/checkpoints/*.pth
+data/generated/
+results/*.log
+.DS_Store
+
+data/samples/*.raw

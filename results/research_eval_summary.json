@@ -1,0 +1,423 @@
+{
+  "description": "scene-disjoint synthetic pilot; not an official dataset score",
+  "seed": 20261211,
+  "test_patches": 10,
+  "crop_side": 192,
+  "scene_splits": {
+    "train": [
+      "Pentagon",
+      "Snow",
+      "camera",
+      "coins",
+      "brick",
+      "grass",
+      "clock",
+      "chelsea",
+      "astronaut",
+      "coffee"
+    ],
+    "validation": [
+      "Lena",
+      "page",
+      "text"
+    ],
+    "test": [
+      "Public Square",
+      "moon",
+      "gravel",
+      "rocket",
+      "horse"
+    ]
+  },
+  "source_sha256": {
+    "Pentagon": "882162cf5327b599c71a47700de45d2c69f90af176fb46855d8ca2b4b60e538d",
+    "Snow": "1ce1af56da8ea33cf3d4d769961bd1c6b54d037d14ed3ff5c039b2068e25dc91",
+    "camera": "5cb24482a53416f99052258be2b1ee38cd31c559a70c8a8b321cba231b332e21",
+    "coins": "e080cc03805f1fa70516c3cb84883d4633bda2a1b51841da7c22f3d14c072451",
+    "brick": "664a145c5253f0d66db1a12776785f0ea35a44cc7447ffc933f6d6118dc58643",
+    "grass": "b18dae4c68bf850a7a7b28a29d1846c76be890665117b57fd125fe29c4d4ede6",
+    "clock": "ad313afa739ea86c00ce55d190f1fa284c1982e9bc70eb4c9b21ac29c5c7a85c",
+    "chelsea": "cd822d0a5b86379f987b3120f75a6e7c7be64e292b25a23bd858af5c9db1fed6",
+    "astronaut": "5492ee081c90c2bb57bcdf9a2a43866ea52f2a1906d4d26fc70e0d895a8105dd",
+    "coffee": "eb912f2139bec052cf84b4a787e6043d5ade880db8783e196e2f825c437889d3",
+    "Lena": "41aab5c029c71df6108ff27611c49f92153d7c24c3fca2385875574186e6515f",
+    "page": "667bfd85aab58052ae90251fae1a265cf8be6d1097b1e61dcfc183b65887a1fe",
+    "text": "6705caed21e6281799a52591c27498da5526cace39f2b6af3141b2ff11e2e517",
+    "Public Square": "1a21dc93918d3d928462b8a2fd219721d2cb59cbd9e90927c4345a39d3dd9ca6",
+    "moon": "a20362266d5b01021f6f0f54bd603c3137f921b741770420deeb5ea0141716c0",
+    "gravel": "3d51ad45f789cd8b98534b7af6bce774e499ead45421135afd757358c7230009",
+    "rocket": "0858bba4115ff452b3ddf829d203cf8bedf7ce3bc86b739f6ef97ed9ba94214d",
+    "horse": "943ad6ef4dc9bc3c078fd504c7dc9ff85e342cf953be2d2a8eb71644c476bb14"
+  },
+  "noise_levels": [
+    15,
+    25,
+    50
+  ],
+  "sr_resize": "Pillow BICUBIC down/up x4 with antialiasing on downsample",
+  "timing": "model loading excluded; torch.mps.synchronize after inference",
+  "results": {
+    "noise": {
+      "DnCNN σ=15": {
+        "psnr_db": 34.1133,
+        "ssim": 0.8421,
+        "mae": 4.0539,
+        "brightness_error": 0.2618,
+        "false_highlights": 0.0,
+        "seconds": 0.0125,
+        "count": 10,
+        "latency_p95": 0.0185
+      },
+      "BM3D oracle σ=15": {
+        "psnr_db": 34.0704,
+        "ssim": 0.8476,
+        "mae": 4.1273,
+        "brightness_error": 0.199,
+        "false_highlights": 0.0,
+        "seconds": 0.5219,
+        "count": 10,
+        "latency_p95": 0.662
+      },
+      "Ultra estimated σ=15": {
+        "psnr_db": 34.2859,
+        "ssim": 0.8476,
+        "mae": 4.0168,
+        "brightness_error": 0.2364,
+        "false_highlights": 0.0,
+        "seconds": 0.5123,
+        "count": 10,
+        "latency_p95": 0.5551
+      },
+      "DRUNet oracle σ=15": {
+        "psnr_db": 34.6126,
+        "ssim": 0.8548,
+        "mae": 3.93,
+        "brightness_error": 0.2452,
+        "false_highlights": 0.0,
+        "seconds": 0.0481,
+        "count": 10,
+        "latency_p95": 0.0595
+      },
+      "DRUNet estimated σ=15": {
+        "psnr_db": 34.4925,
+        "ssim": 0.8479,
+        "mae": 3.9023,
+        "brightness_error": 0.242,
+        "false_highlights": 0.0,
+        "seconds": 0.0362,
+        "count": 10,
+        "latency_p95": 0.0373
+      },
+      "Restormer blind σ=15": {
+        "psnr_db": 32.2394,
+        "ssim": 0.7375,
+        "mae": 4.8674,
+        "brightness_error": 0.2142,
+        "false_highlights": 0.0,
+        "seconds": 0.1977,
+        "count": 10,
+        "latency_p95": 0.3077
+      },
+      "DnCNN σ=25": {
+        "psnr_db": 31.1628,
+        "ssim": 0.7779,
+        "mae": 5.8444,
+        "brightness_error": 0.6182,
+        "false_highlights": 0.0,
+        "seconds": 0.0113,
+        "count": 10,
+        "latency_p95": 0.0128
+      },
+      "BM3D oracle σ=25": {
+        "psnr_db": 31.2128,
+        "ssim": 0.8011,
+        "mae": 5.921,
+        "brightness_error": 0.5214,
+        "false_highlights": 0.0,
+        "seconds": 0.5368,
+        "count": 10,
+        "latency_p95": 0.7609
+      },
+      "Ultra estimated σ=25": {
+        "psnr_db": 31.436,
+        "ssim": 0.7922,
+        "mae": 5.7395,
+        "brightness_error": 0.5634,
+        "false_highlights": 0.0,
+        "seconds": 0.5387,
+        "count": 10,
+        "latency_p95": 0.69
+      },
+      "DRUNet oracle σ=25": {
+        "psnr_db": 31.7786,
+        "ssim": 0.8144,
+        "mae": 5.6568,
+        "brightness_error": 0.6504,
+        "false_highlights": 0.0,
+        "seconds": 0.0474,
+        "count": 10,
+        "latency_p95": 0.0605
+      },
+      "DRUNet estimated σ=25": {
+        "psnr_db": 31.6051,
+        "ssim": 0.7944,
+        "mae": 5.6132,
+        "brightness_error": 0.5266,
+        "false_highlights": 0.0,
+        "seconds": 0.0366,
+        "count": 10,
+        "latency_p95": 0.0384
+      },
+      "Restormer blind σ=25": {
+        "psnr_db": 28.2931,
+        "ssim": 0.5986,
+        "mae": 7.9602,
+        "brightness_error": 0.4598,
+        "false_highlights": 0.0,
+        "seconds": 0.1783,
+        "count": 10,
+        "latency_p95": 0.1897
+      },
+      "DnCNN σ=50": {
+        "psnr_db": 26.2438,
+        "ssim": 0.6444,
+        "mae": 10.7297,
+        "brightness_error": 3.0005,
+        "false_highlights": 0.0,
+        "seconds": 0.0117,
+        "count": 10,
+        "latency_p95": 0.0146
+      },
+      "BM3D oracle σ=50": {
+        "psnr_db": 26.7791,
+        "ssim": 0.7237,
+        "mae": 10.551,
+        "brightness_error": 2.4718,
+        "false_highlights": 0.0,
+        "seconds": 0.5097,
+        "count": 10,
+        "latency_p95": 0.5659
+      },
+      "Ultra estimated σ=50": {
+        "psnr_db": 26.7989,
+        "ssim": 0.6715,
+        "mae": 10.3214,
+        "brightness_error": 2.6844,
+        "false_highlights": 0.0,
+        "seconds": 0.5255,
+        "count": 10,
+        "latency_p95": 0.5892
+      },
+      "DRUNet oracle σ=50": {
+        "psnr_db": 27.019,
+        "ssim": 0.741,
+        "mae": 10.497,
+        "brightness_error": 3.009,
+        "false_highlights": 0.0,
+        "seconds": 0.044,
+        "count": 10,
+        "latency_p95": 0.0533
+      },
+      "DRUNet estimated σ=50": {
+        "psnr_db": 26.8682,
+        "ssim": 0.6829,
+        "mae": 10.1607,
+        "brightness_error": 2.4474,
+        "false_highlights": 0.0,
+        "seconds": 0.0369,
+        "count": 10,
+        "latency_p95": 0.0392
+      },
+      "Restormer blind σ=50": {
+        "psnr_db": 22.1786,
+        "ssim": 0.3757,
+        "mae": 16.1333,
+        "brightness_error": 2.2139,
+        "false_highlights": 0.0,
+        "seconds": 0.1756,
+        "count": 10,
+        "latency_p95": 0.1894
+      }
+    },
+    "lowlight": {
+      "gamma": {
+        "psnr_db": 22.1363,
+        "ssim": 0.8896,
+        "mae": 19.9919,
+        "brightness_error": -19.9879,
+        "false_highlights": 0.0,
+        "seconds": 0.0,
+        "count": 10,
+        "latency_p95": 0.0001
+      },
+      "sequential fusion": {
+        "psnr_db": 22.1363,
+        "ssim": 0.8896,
+        "mae": 19.9919,
+        "brightness_error": -19.9879,
+        "false_highlights": 0.0,
+        "seconds": 0.0036,
+        "count": 10,
+        "latency_p95": 0.0108
+      },
+      "preservation balanced": {
+        "psnr_db": 19.7285,
+        "ssim": 0.7595,
+        "mae": 24.5282,
+        "brightness_error": -18.6955,
+        "false_highlights": 0.0002,
+        "seconds": 0.0035,
+        "count": 10,
+        "latency_p95": 0.0088
+      },
+      "joint repair": {
+        "psnr_db": 26.6071,
+        "ssim": 0.8999,
+        "mae": 9.9111,
+        "brightness_error": -0.0558,
+        "false_highlights": 0.0001,
+        "seconds": 0.0024,
+        "count": 10,
+        "latency_p95": 0.0029
+      }
+    },
+    "mixed": {
+      "gamma": {
+        "psnr_db": 14.947,
+        "ssim": 0.1542,
+        "mae": 36.9937,
+        "brightness_error": -12.5321,
+        "false_highlights": 0.0,
+        "seconds": 0.0,
+        "count": 10,
+        "latency_p95": 0.0001
+      },
+      "sequential fusion": {
+        "psnr_db": 21.0094,
+        "ssim": 0.6802,
+        "mae": 23.8051,
+        "brightness_error": -12.5386,
+        "false_highlights": 0.0,
+        "seconds": 0.0146,
+        "count": 10,
+        "latency_p95": 0.0169
+      },
+      "preservation balanced": {
+        "psnr_db": 17.8009,
+        "ssim": 0.2259,
+        "mae": 26.6931,
+        "brightness_error": 0.9465,
+        "false_highlights": 0.0003,
+        "seconds": 0.0024,
+        "count": 10,
+        "latency_p95": 0.0027
+      },
+      "joint repair": {
+        "psnr_db": 22.734,
+        "ssim": 0.6612,
+        "mae": 14.722,
+        "brightness_error": 0.7764,
+        "false_highlights": 0.0001,
+        "seconds": 0.0022,
+        "count": 10,
+        "latency_p95": 0.0028
+      }
+    },
+    "identity": {
+      "preservation balanced": {
+        "psnr_db": 10.0803,
+        "ssim": 0.7886,
+        "mae": 39.3087,
+        "brightness_error": 39.3087,
+        "false_highlights": 0.0005,
+        "seconds": 0.0023,
+        "count": 8,
+        "latency_p95": 0.0026
+      },
+      "joint repair": {
+        "psnr_db": 13.8737,
+        "ssim": 0.7305,
+        "mae": 61.3516,
+        "brightness_error": 61.3505,
+        "false_highlights": 0.0035,
+        "seconds": 0.0022,
+        "count": 8,
+        "latency_p95": 0.0023
+      },
+      "joint repair strength=0": {
+        "psnr_db": null,
+        "ssim": 1.0,
+        "mae": 0.0,
+        "brightness_error": 0.0,
+        "false_highlights": 0.0,
+        "seconds": 0.0022,
+        "count": 8,
+        "latency_p95": 0.0022
+      }
+    },
+    "sr_bicubic_x4": {
+      "bicubic": {
+        "psnr_db": 28.5504,
+        "ssim": 0.8326,
+        "mae": 5.9333,
+        "brightness_error": 0.0261,
+        "false_highlights": 0.0,
+        "seconds": 0.0001,
+        "count": 10,
+        "latency_p95": 0.0001
+      },
+      "EDSR": {
+        "psnr_db": 30.7466,
+        "ssim": 0.8775,
+        "mae": 4.4952,
+        "brightness_error": 0.0832,
+        "false_highlights": 0.0,
+        "seconds": 0.0045,
+        "count": 10,
+        "latency_p95": 0.0101
+      },
+      "SwinIR-S": {
+        "psnr_db": 30.8628,
+        "ssim": 0.8822,
+        "mae": 4.3878,
+        "brightness_error": 0.0689,
+        "false_highlights": 0.0,
+        "seconds": 0.0311,
+        "count": 10,
+        "latency_p95": 0.0377
+      }
+    },
+    "identity_dark": {
+      "preservation balanced": {
+        "psnr_db": null,
+        "ssim": 1.0,
+        "mae": 0.0,
+        "brightness_error": 0.0,
+        "false_highlights": 0.0,
+        "seconds": 0.0022,
+        "count": 2,
+        "latency_p95": 0.0022
+      },
+      "joint repair": {
+        "psnr_db": 9.6601,
+        "ssim": 0.8385,
+        "mae": 83.6624,
+        "brightness_error": 83.6624,
+        "false_highlights": 0.0026,
+        "seconds": 0.0024,
+        "count": 2,
+        "latency_p95": 0.0024
+      },
+      "joint repair strength=0": {
+        "psnr_db": null,
+        "ssim": 1.0,
+        "mae": 0.0,
+        "brightness_error": 0.0,
+        "false_highlights": 0.0,
+        "seconds": 0.0022,
+        "count": 2,
+        "latency_p95": 0.0022
+      }
+    }
+  }
+}

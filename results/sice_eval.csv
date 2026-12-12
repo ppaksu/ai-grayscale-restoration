@@ -1,0 +1,659 @@
+scene,task,method,psnr_db,ssim,mae,brightness_error,seconds
+sample_4,enhance_low1,input,7.3583,0.230732,106.1622,-106.1622,0.0
+sample_4,enhance_low1,recommended auto,12.2366,0.741058,60.1918,-60.1918,0.1363
+sample_4,enhance_low1,confidence auto,26.9155,0.906977,7.8887,-2.7953,0.8605
+sample_4,enhance_low1,current fusion manual,12.2366,0.741058,60.1918,-60.1918,0.0071
+sample_4,enhance_low1,synthetic joint manual,18.7646,0.878825,25.4002,-25.3302,0.0338
+sample_4,enhance_low1,real fine-tuned manual,24.2933,0.892563,10.7757,0.864,0.0152
+sample_4,enhance_low1,Retinexformer manual,26.9155,0.906977,7.8887,-2.7953,0.155
+sample_4,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_4,preserve_label,recommended auto,,0.998339,0.1471,-0.0476,0.1285
+sample_4,preserve_label,confidence auto,,0.998339,0.1471,-0.0476,0.0868
+sample_4,preserve_label,current fusion manual,,0.907636,51.292,51.292,0.0072
+sample_4,preserve_label,synthetic joint manual,,0.868298,73.6307,73.6307,0.0086
+sample_4,preserve_label,real fine-tuned manual,,0.870475,48.0546,48.0546,0.009
+sample_4,preserve_label,Retinexformer manual,,0.841526,25.0123,24.4004,0.1587
+sample_5,enhance_low1,input,8.1234,0.290739,97.1394,-97.1394,0.0
+sample_5,enhance_low1,recommended auto,13.9934,0.775474,48.6467,-48.646,0.017
+sample_5,enhance_low1,confidence auto,18.1673,0.80498,28.0091,-25.266,0.1464
+sample_5,enhance_low1,current fusion manual,13.9934,0.775474,48.6467,-48.646,0.0067
+sample_5,enhance_low1,synthetic joint manual,20.4325,0.824308,20.9254,-19.611,0.0191
+sample_5,enhance_low1,real fine-tuned manual,13.7643,0.560123,47.8983,-45.813,0.0074
+sample_5,enhance_low1,Retinexformer manual,18.1673,0.80498,28.0091,-25.266,0.1288
+sample_5,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_5,preserve_label,recommended auto,,0.997085,0.8851,0.009,0.0872
+sample_5,preserve_label,confidence auto,,0.997085,0.8851,0.009,0.0763
+sample_5,preserve_label,current fusion manual,,0.879867,50.0251,50.0251,0.0059
+sample_5,preserve_label,synthetic joint manual,,0.74541,69.6032,69.6032,0.0082
+sample_5,preserve_label,real fine-tuned manual,,0.867048,38.3094,38.3094,0.0084
+sample_5,preserve_label,Retinexformer manual,,0.696221,27.3137,12.6506,0.1301
+sample_6,enhance_low1,input,8.1257,0.209579,96.7584,-96.7584,0.0
+sample_6,enhance_low1,recommended auto,13.0173,0.673729,55.0678,-55.0676,0.0088
+sample_6,enhance_low1,confidence auto,21.4506,0.806622,19.9303,-12.6203,0.1331
+sample_6,enhance_low1,current fusion manual,13.0173,0.673729,55.0678,-55.0676,0.0068
+sample_6,enhance_low1,synthetic joint manual,19.9793,0.783387,22.3052,-21.7185,0.0075
+sample_6,enhance_low1,real fine-tuned manual,17.635,0.747248,30.4563,-20.9691,0.0081
+sample_6,enhance_low1,Retinexformer manual,21.4506,0.806622,19.9303,-12.6203,0.1305
+sample_6,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_6,preserve_label,recommended auto,,0.99746,0.4617,-0.017,0.0799
+sample_6,preserve_label,confidence auto,,0.99746,0.4617,-0.017,0.0756
+sample_6,preserve_label,current fusion manual,,0.884386,52.1089,52.1089,0.0062
+sample_6,preserve_label,synthetic joint manual,,0.814033,72.0263,72.0263,0.0074
+sample_6,preserve_label,real fine-tuned manual,,0.830824,45.3826,45.3826,0.0074
+sample_6,preserve_label,Retinexformer manual,,0.757662,22.9042,8.8793,0.1345
+sample_7,enhance_low1,input,6.2353,0.234649,122.8009,-122.8009,0.0
+sample_7,enhance_low1,recommended auto,10.1157,0.610183,75.6188,-75.6186,0.0089
+sample_7,enhance_low1,confidence auto,14.2394,0.751107,45.5559,-21.0024,0.1631
+sample_7,enhance_low1,current fusion manual,10.1157,0.610183,75.6188,-75.6186,0.0074
+sample_7,enhance_low1,synthetic joint manual,14.5063,0.724955,41.4763,-40.7598,0.0093
+sample_7,enhance_low1,real fine-tuned manual,13.5136,0.757848,49.8892,-21.6156,0.0091
+sample_7,enhance_low1,Retinexformer manual,14.2394,0.751107,45.5559,-21.0024,0.1667
+sample_7,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_7,preserve_label,recommended auto,,0.998057,0.3199,-0.038,0.0882
+sample_7,preserve_label,confidence auto,,0.998057,0.3199,-0.038,0.0891
+sample_7,preserve_label,current fusion manual,,0.92551,46.4317,46.4317,0.0066
+sample_7,preserve_label,synthetic joint manual,,0.901676,67.8526,67.8526,0.0089
+sample_7,preserve_label,real fine-tuned manual,,0.877193,44.4822,44.4822,0.0111
+sample_7,preserve_label,Retinexformer manual,,0.769399,28.1732,27.3412,0.1607
+sample_8,enhance_low1,input,7.4965,0.235984,104.0984,-104.0984,0.0
+sample_8,enhance_low1,recommended auto,12.3269,0.669015,59.8561,-59.856,0.009
+sample_8,enhance_low1,confidence auto,22.3407,0.764112,17.0232,-10.7784,0.163
+sample_8,enhance_low1,current fusion manual,12.3269,0.669015,59.8561,-59.856,0.0072
+sample_8,enhance_low1,synthetic joint manual,17.8626,0.775482,29.934,-29.7835,0.0101
+sample_8,enhance_low1,real fine-tuned manual,17.4713,0.699863,31.5241,-23.1801,0.0094
+sample_8,enhance_low1,Retinexformer manual,22.3407,0.764112,17.0232,-10.7784,0.1589
+sample_8,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_8,preserve_label,recommended auto,,0.99749,0.312,-0.0384,0.0883
+sample_8,preserve_label,confidence auto,,0.99749,0.312,-0.0384,0.0852
+sample_8,preserve_label,current fusion manual,,0.902148,48.9968,48.9968,0.007
+sample_8,preserve_label,synthetic joint manual,,0.853761,68.103,68.103,0.0094
+sample_8,preserve_label,real fine-tuned manual,,0.857791,42.9605,42.9605,0.0089
+sample_8,preserve_label,Retinexformer manual,,0.749196,28.9507,16.6804,0.1586
+sample_9,enhance_low1,input,7.5184,0.288399,104.6085,-104.6085,0.0
+sample_9,enhance_low1,recommended auto,12.9417,0.795805,55.8166,-55.8164,0.0089
+sample_9,enhance_low1,confidence auto,26.3576,0.911403,10.964,-9.0173,0.1672
+sample_9,enhance_low1,current fusion manual,12.9417,0.795805,55.8166,-55.8164,0.0076
+sample_9,enhance_low1,synthetic joint manual,20.3489,0.916296,21.9321,-21.5323,0.0092
+sample_9,enhance_low1,real fine-tuned manual,25.7067,0.905353,10.4288,-2.1546,0.0093
+sample_9,enhance_low1,Retinexformer manual,26.3576,0.911403,10.964,-9.0173,0.1595
+sample_9,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_9,preserve_label,recommended auto,,0.997963,0.1652,-0.0379,0.0873
+sample_9,preserve_label,confidence auto,,0.997963,0.1652,-0.0379,0.0875
+sample_9,preserve_label,current fusion manual,,0.911186,50.4237,50.4237,0.0071
+sample_9,preserve_label,synthetic joint manual,,0.858858,72.2696,72.2696,0.0101
+sample_9,preserve_label,real fine-tuned manual,,0.877054,46.6881,46.6881,0.0094
+sample_9,preserve_label,Retinexformer manual,,0.81668,31.7282,27.3243,0.16
+sample_10,enhance_low1,input,7.7774,0.220286,99.8648,-99.8648,0.0
+sample_10,enhance_low1,recommended auto,12.7763,0.74917,55.3976,-55.3975,0.0235
+sample_10,enhance_low1,confidence auto,30.3262,0.936129,5.9273,4.3222,0.1591
+sample_10,enhance_low1,current fusion manual,12.7763,0.74917,55.3976,-55.3975,0.0065
+sample_10,enhance_low1,synthetic joint manual,19.4773,0.875324,23.0503,-21.6269,0.0241
+sample_10,enhance_low1,real fine-tuned manual,26.9224,0.902643,8.243,1.4096,0.0094
+sample_10,enhance_low1,Retinexformer manual,30.3262,0.936129,5.9273,4.3222,0.1596
+sample_10,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_10,preserve_label,recommended auto,,0.998588,0.1416,-0.0243,0.097
+sample_10,preserve_label,confidence auto,,0.998588,0.1416,-0.0243,0.0886
+sample_10,preserve_label,current fusion manual,,0.896126,52.6472,52.6472,0.0072
+sample_10,preserve_label,synthetic joint manual,,0.839074,75.6664,75.6664,0.0099
+sample_10,preserve_label,real fine-tuned manual,,0.866236,48.0134,48.0134,0.0092
+sample_10,preserve_label,Retinexformer manual,,0.846646,28.3372,23.6546,0.1612
+sample_11,enhance_low1,input,7.7191,0.246526,99.7993,-99.7991,0.0
+sample_11,enhance_low1,recommended auto,13.3214,0.726301,51.796,-51.6851,0.0104
+sample_11,enhance_low1,confidence auto,23.2877,0.843951,14.5841,-8.5749,0.1598
+sample_11,enhance_low1,current fusion manual,13.3214,0.726301,51.796,-51.6851,0.0073
+sample_11,enhance_low1,synthetic joint manual,20.6028,0.814888,21.3793,-17.6789,0.0096
+sample_11,enhance_low1,real fine-tuned manual,22.5434,0.824149,15.7454,2.5306,0.01
+sample_11,enhance_low1,Retinexformer manual,23.2877,0.843951,14.5841,-8.5749,0.1561
+sample_11,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_11,preserve_label,recommended auto,,0.996892,0.2818,-0.0201,0.0879
+sample_11,preserve_label,confidence auto,,0.996892,0.2818,-0.0201,0.0859
+sample_11,preserve_label,current fusion manual,,0.878659,49.4195,49.4195,0.0064
+sample_11,preserve_label,synthetic joint manual,,0.837856,71.0381,71.0381,0.0088
+sample_11,preserve_label,real fine-tuned manual,,0.840086,39.7792,39.7781,0.0098
+sample_11,preserve_label,Retinexformer manual,,0.803458,29.196,29.0839,0.1572
+sample_16,enhance_low1,input,7.2521,0.209147,107.0036,-107.003,0.0
+sample_16,enhance_low1,recommended auto,11.9723,0.670526,60.7038,-60.6099,0.02
+sample_16,enhance_low1,confidence auto,19.5177,0.834223,22.5822,-15.8638,0.1323
+sample_16,enhance_low1,current fusion manual,11.9723,0.670526,60.7038,-60.6099,0.0067
+sample_16,enhance_low1,synthetic joint manual,17.716,0.779713,27.6771,-26.3328,0.0236
+sample_16,enhance_low1,real fine-tuned manual,20.4081,0.828984,18.7324,-2.8046,0.0077
+sample_16,enhance_low1,Retinexformer manual,19.5177,0.834223,22.5822,-15.8638,0.1304
+sample_16,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_16,preserve_label,recommended auto,,0.996058,0.5855,-0.0218,0.0826
+sample_16,preserve_label,confidence auto,,0.996058,0.5855,-0.0218,0.0705
+sample_16,preserve_label,current fusion manual,,0.900719,50.7142,50.7142,0.0059
+sample_16,preserve_label,synthetic joint manual,,0.854939,71.332,71.332,0.0083
+sample_16,preserve_label,real fine-tuned manual,,0.871935,44.9857,44.9822,0.0069
+sample_16,preserve_label,Retinexformer manual,,0.785241,29.214,22.5765,0.1197
+sample_17,enhance_low1,input,6.5346,0.22493,117.9856,-117.9814,0.0
+sample_17,enhance_low1,recommended auto,10.908,0.651054,69.6707,-69.4993,0.0179
+sample_17,enhance_low1,confidence auto,16.3738,0.814821,32.3825,-19.7534,0.1656
+sample_17,enhance_low1,current fusion manual,10.908,0.651054,69.6707,-69.4993,0.0066
+sample_17,enhance_low1,synthetic joint manual,15.9677,0.760696,35.7988,-34.5936,0.019
+sample_17,enhance_low1,real fine-tuned manual,16.4727,0.803416,33.2752,-11.5933,0.0106
+sample_17,enhance_low1,Retinexformer manual,16.3738,0.814821,32.3825,-19.7534,0.1564
+sample_17,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_17,preserve_label,recommended auto,,0.998638,0.2675,-0.0183,0.0957
+sample_17,preserve_label,confidence auto,,0.998638,0.2675,-0.0183,0.0871
+sample_17,preserve_label,current fusion manual,,0.915833,47.2823,47.2823,0.0068
+sample_17,preserve_label,synthetic joint manual,,0.883491,68.0766,68.0766,0.0095
+sample_17,preserve_label,real fine-tuned manual,,0.89002,41.7723,41.7704,0.0095
+sample_17,preserve_label,Retinexformer manual,,0.773672,29.7168,28.7117,0.1583
+sample_23,enhance_low1,input,7.0897,0.215618,106.3518,-106.3513,0.0
+sample_23,enhance_low1,recommended auto,11.9677,0.700701,59.8869,-59.6864,0.0117
+sample_23,enhance_low1,confidence auto,24.3779,0.887923,13.3404,-10.9092,0.1613
+sample_23,enhance_low1,current fusion manual,11.9677,0.700701,59.8869,-59.6864,0.0071
+sample_23,enhance_low1,synthetic joint manual,17.7531,0.794298,30.8608,-26.1163,0.009
+sample_23,enhance_low1,real fine-tuned manual,24.1369,0.849225,12.5004,-5.09,0.0094
+sample_23,enhance_low1,Retinexformer manual,24.3779,0.887923,13.3404,-10.9092,0.1572
+sample_23,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_23,preserve_label,recommended auto,,0.998199,0.2869,-0.0439,0.0848
+sample_23,preserve_label,confidence auto,,0.998199,0.2869,-0.0439,0.0856
+sample_23,preserve_label,current fusion manual,,0.876789,47.4015,47.4015,0.0073
+sample_23,preserve_label,synthetic joint manual,,0.833549,68.4342,68.4342,0.0091
+sample_23,preserve_label,real fine-tuned manual,,0.857854,38.3977,38.3907,0.0102
+sample_23,preserve_label,Retinexformer manual,,0.780245,35.7884,30.7557,0.1572
+sample_28,enhance_low1,input,7.8755,0.254444,96.5107,-96.5107,0.0
+sample_28,enhance_low1,recommended auto,12.7438,0.639607,54.9129,-54.8902,0.012
+sample_28,enhance_low1,confidence auto,17.4432,0.712818,28.6566,-17.3713,0.143
+sample_28,enhance_low1,current fusion manual,12.7438,0.639607,54.9129,-54.8902,0.0064
+sample_28,enhance_low1,synthetic joint manual,16.3935,0.718089,34.6478,-34.1691,0.0098
+sample_28,enhance_low1,real fine-tuned manual,12.4769,0.499494,47.9681,-39.8691,0.0081
+sample_28,enhance_low1,Retinexformer manual,17.4432,0.712818,28.6566,-17.3713,0.1413
+sample_28,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_28,preserve_label,recommended auto,,0.998063,0.2583,-0.0124,0.079
+sample_28,preserve_label,confidence auto,,0.998063,0.2583,-0.0124,0.0776
+sample_28,preserve_label,current fusion manual,,0.849135,45.6218,45.6218,0.0062
+sample_28,preserve_label,synthetic joint manual,,0.777202,65.3204,65.3204,0.0084
+sample_28,preserve_label,real fine-tuned manual,,0.835211,37.5866,37.5812,0.0081
+sample_28,preserve_label,Retinexformer manual,,0.656503,33.0487,25.9112,0.1428
+sample_31,enhance_low1,input,10.695,0.305485,68.2159,-68.0411,0.0
+sample_31,enhance_low1,recommended auto,17.1719,0.745666,31.7031,-30.5527,0.09
+sample_31,enhance_low1,confidence auto,10.6888,0.303827,68.2537,-68.0874,0.0791
+sample_31,enhance_low1,current fusion manual,17.1734,0.743346,31.7039,-30.5435,0.006
+sample_31,enhance_low1,synthetic joint manual,22.1422,0.615288,14.4636,-6.0051,0.0201
+sample_31,enhance_low1,real fine-tuned manual,14.5795,0.557436,39.8879,-31.0513,0.0076
+sample_31,enhance_low1,Retinexformer manual,13.4534,0.442113,49.2693,-42.762,0.1358
+sample_31,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_31,preserve_label,recommended auto,,0.998164,0.2578,0.0217,0.0739
+sample_31,preserve_label,confidence auto,,0.998164,0.2578,0.0217,0.0719
+sample_31,preserve_label,current fusion manual,,0.842361,48.058,48.058,0.006
+sample_31,preserve_label,synthetic joint manual,,0.735506,65.1975,65.1975,0.0074
+sample_31,preserve_label,real fine-tuned manual,,0.807241,36.3554,36.3551,0.008
+sample_31,preserve_label,Retinexformer manual,,0.705801,43.6407,-11.195,0.1251
+sample_33,enhance_low1,input,7.3507,0.217809,103.3475,-103.3472,0.0
+sample_33,enhance_low1,recommended auto,12.2283,0.725356,57.6615,-57.4734,0.0105
+sample_33,enhance_low1,confidence auto,26.9775,0.9285,10.1782,-6.1221,0.1447
+sample_33,enhance_low1,current fusion manual,12.2283,0.725356,57.6615,-57.4734,0.0061
+sample_33,enhance_low1,synthetic joint manual,18.119,0.846202,29.0351,-23.7647,0.0083
+sample_33,enhance_low1,real fine-tuned manual,25.1724,0.892743,12.2204,-4.3486,0.0087
+sample_33,enhance_low1,Retinexformer manual,26.9775,0.9285,10.1782,-6.1221,0.1427
+sample_33,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_33,preserve_label,recommended auto,,0.998559,0.1918,-0.032,0.0783
+sample_33,preserve_label,confidence auto,,0.998559,0.1918,-0.032,0.0775
+sample_33,preserve_label,current fusion manual,,0.886482,49.3302,49.3302,0.0063
+sample_33,preserve_label,synthetic joint manual,,0.815065,69.9911,69.9911,0.0097
+sample_33,preserve_label,real fine-tuned manual,,0.864513,40.7023,40.6927,0.0091
+sample_33,preserve_label,Retinexformer manual,,0.78086,29.9319,25.5066,0.1409
+sample_34,enhance_low1,input,8.1312,0.339303,93.1414,-93.1412,0.0
+sample_34,enhance_low1,recommended auto,14.2159,0.815359,44.5555,-44.31,0.0903
+sample_34,enhance_low1,confidence auto,25.0757,0.898797,11.6642,-8.2563,0.1404
+sample_34,enhance_low1,current fusion manual,14.2224,0.817006,44.5457,-44.2771,0.0073
+sample_34,enhance_low1,synthetic joint manual,18.7643,0.856722,26.5493,-22.8209,0.0083
+sample_34,enhance_low1,real fine-tuned manual,13.9982,0.637921,43.7968,-36.8927,0.0097
+sample_34,enhance_low1,Retinexformer manual,25.0757,0.898797,11.6642,-8.2563,0.1417
+sample_34,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_34,preserve_label,recommended auto,,0.998544,0.3025,-0.008,0.0787
+sample_34,preserve_label,confidence auto,,0.998544,0.3025,-0.008,0.0782
+sample_34,preserve_label,current fusion manual,,0.849316,45.4612,45.4612,0.0065
+sample_34,preserve_label,synthetic joint manual,,0.756025,65.4825,65.4825,0.0084
+sample_34,preserve_label,real fine-tuned manual,,0.827199,36.6223,36.6141,0.0085
+sample_34,preserve_label,Retinexformer manual,,0.663696,35.4906,23.258,0.1436
+sample_37,enhance_low1,input,10.2604,0.424859,72.2272,-72.2239,0.0
+sample_37,enhance_low1,recommended auto,17.9279,0.790798,29.0176,-28.5932,0.0899
+sample_37,enhance_low1,confidence auto,10.244,0.421204,72.3322,-72.3279,0.0805
+sample_37,enhance_low1,current fusion manual,17.9446,0.79899,28.9988,-28.5657,0.0061
+sample_37,enhance_low1,synthetic joint manual,23.2426,0.779772,13.5066,-10.6276,0.0215
+sample_37,enhance_low1,real fine-tuned manual,16.3162,0.607963,31.8241,-19.4862,0.008
+sample_37,enhance_low1,Retinexformer manual,20.2013,0.729739,20.4568,-5.4491,0.1444
+sample_37,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_37,preserve_label,recommended auto,,0.998482,0.5594,-0.0337,0.0777
+sample_37,preserve_label,confidence auto,,0.998482,0.5594,-0.0337,0.0734
+sample_37,preserve_label,current fusion manual,,0.816167,45.052,45.052,0.0062
+sample_37,preserve_label,synthetic joint manual,,0.681352,68.0546,68.0546,0.0079
+sample_37,preserve_label,real fine-tuned manual,,0.831361,33.1188,33.1127,0.0078
+sample_37,preserve_label,Retinexformer manual,,0.649709,30.6165,25.255,0.1351
+sample_38,enhance_low1,input,8.761,0.261139,84.4446,-84.4442,0.0
+sample_38,enhance_low1,recommended auto,13.8709,0.677293,46.6299,-46.5433,0.0868
+sample_38,enhance_low1,confidence auto,18.9718,0.743815,22.8176,-13.734,0.1436
+sample_38,enhance_low1,current fusion manual,13.877,0.680501,46.6092,-46.513,0.0065
+sample_38,enhance_low1,synthetic joint manual,17.5859,0.731186,29.1763,-27.6921,0.0088
+sample_38,enhance_low1,real fine-tuned manual,15.1317,0.571862,33.3772,-26.2542,0.0085
+sample_38,enhance_low1,Retinexformer manual,18.9718,0.743815,22.8176,-13.734,0.1416
+sample_38,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_38,preserve_label,recommended auto,,0.998598,0.2978,-0.0248,0.0785
+sample_38,preserve_label,confidence auto,,0.998598,0.2978,-0.0248,0.08
+sample_38,preserve_label,current fusion manual,,0.83269,46.0769,46.0769,0.0061
+sample_38,preserve_label,synthetic joint manual,,0.723543,66.6735,66.6735,0.0088
+sample_38,preserve_label,real fine-tuned manual,,0.827923,35.0251,35.0075,0.0081
+sample_38,preserve_label,Retinexformer manual,,0.702654,30.6674,15.4632,0.1405
+sample_39,enhance_low1,input,5.6741,0.045507,128.8958,-128.8958,0.0
+sample_39,enhance_low1,recommended auto,7.5213,0.255219,103.8526,-103.8525,0.0108
+sample_39,enhance_low1,confidence auto,9.6891,0.491724,79.8444,-79.2203,0.1445
+sample_39,enhance_low1,current fusion manual,7.5213,0.255219,103.8526,-103.8525,0.0063
+sample_39,enhance_low1,synthetic joint manual,7.9559,0.264696,97.3025,-96.7036,0.0088
+sample_39,enhance_low1,real fine-tuned manual,8.7117,0.356727,89.4809,-88.5305,0.0081
+sample_39,enhance_low1,Retinexformer manual,9.6891,0.491724,79.8444,-79.2203,0.1408
+sample_39,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_39,preserve_label,recommended auto,,0.999123,0.2806,0.0195,0.0785
+sample_39,preserve_label,confidence auto,,0.999123,0.2806,0.0195,0.0799
+sample_39,preserve_label,current fusion manual,,0.898078,48.1515,48.1515,0.0061
+sample_39,preserve_label,synthetic joint manual,,0.838583,65.9965,65.9965,0.0083
+sample_39,preserve_label,real fine-tuned manual,,0.856344,39.4825,39.4823,0.0085
+sample_39,preserve_label,Retinexformer manual,,0.714403,32.9557,23.6587,0.1414
+sample_46,enhance_low1,input,6.7324,0.046207,113.3956,-113.3926,0.0
+sample_46,enhance_low1,recommended auto,7.2174,0.086549,106.9908,-106.9599,0.0109
+sample_46,enhance_low1,confidence auto,7.7981,0.143233,98.4976,-97.791,0.1417
+sample_46,enhance_low1,current fusion manual,7.2174,0.086549,106.9908,-106.9599,0.0067
+sample_46,enhance_low1,synthetic joint manual,7.2998,0.090789,104.1522,-103.241,0.0081
+sample_46,enhance_low1,real fine-tuned manual,10.2545,0.328072,72.0863,-70.3937,0.0097
+sample_46,enhance_low1,Retinexformer manual,7.7981,0.143233,98.4976,-97.791,0.1427
+sample_46,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_46,preserve_label,recommended auto,,0.998507,0.2805,0.0234,0.0784
+sample_46,preserve_label,confidence auto,,0.998507,0.2805,0.0234,0.0774
+sample_46,preserve_label,current fusion manual,,0.892776,52.0122,52.0122,0.0066
+sample_46,preserve_label,synthetic joint manual,,0.799207,71.9398,71.9398,0.0081
+sample_46,preserve_label,real fine-tuned manual,,0.818543,45.5877,45.5876,0.0089
+sample_46,preserve_label,Retinexformer manual,,0.777852,29.9839,18.5716,0.1411
+sample_49,enhance_low1,input,9.6235,0.331377,83.1049,-83.1048,0.0
+sample_49,enhance_low1,recommended auto,17.3632,0.86235,34.0399,-34.0239,0.0102
+sample_49,enhance_low1,confidence auto,19.6927,0.914873,22.7237,19.6631,0.1595
+sample_49,enhance_low1,current fusion manual,17.3632,0.86235,34.0399,-34.0239,0.007
+sample_49,enhance_low1,synthetic joint manual,31.8916,0.931478,4.6238,0.7322,0.0093
+sample_49,enhance_low1,real fine-tuned manual,17.9318,0.888347,27.4128,24.8257,0.0102
+sample_49,enhance_low1,Retinexformer manual,19.6927,0.914873,22.7237,19.6631,0.1564
+sample_49,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_49,preserve_label,recommended auto,,0.892188,57.17,57.17,0.0078
+sample_49,preserve_label,confidence auto,,1.0,0.0,0.0,0.0015
+sample_49,preserve_label,current fusion manual,,0.892188,57.17,57.17,0.0069
+sample_49,preserve_label,synthetic joint manual,,0.828023,82.7403,82.7403,0.0092
+sample_49,preserve_label,real fine-tuned manual,,0.813881,60.7104,60.7104,0.0095
+sample_49,preserve_label,Retinexformer manual,,0.849152,35.6054,33.3408,0.1586
+sample_50,enhance_low1,input,11.1347,0.134405,64.3055,-64.1718,0.0
+sample_50,enhance_low1,recommended auto,16.3844,0.441699,33.8032,-32.7593,0.0895
+sample_50,enhance_low1,confidence auto,11.1254,0.134576,64.3737,-64.2436,0.078
+sample_50,enhance_low1,current fusion manual,16.3663,0.426623,33.8415,-32.7556,0.0059
+sample_50,enhance_low1,synthetic joint manual,17.6564,0.339563,26.6922,-19.69,0.023
+sample_50,enhance_low1,real fine-tuned manual,16.9083,0.467074,27.5586,-12.4957,0.0079
+sample_50,enhance_low1,Retinexformer manual,16.4859,0.402272,30.8131,-23.7222,0.1268
+sample_50,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_50,preserve_label,recommended auto,,0.994748,0.5288,-0.0199,0.072
+sample_50,preserve_label,confidence auto,,0.994748,0.5288,-0.0199,0.0707
+sample_50,preserve_label,current fusion manual,,0.802881,48.0006,48.0006,0.0068
+sample_50,preserve_label,synthetic joint manual,,0.64887,68.3727,68.3727,0.0079
+sample_50,preserve_label,real fine-tuned manual,,0.717252,39.1403,39.1393,0.0077
+sample_50,preserve_label,Retinexformer manual,,0.681245,35.4065,-2.5204,0.1249
+sample_51,enhance_low1,input,5.8306,0.029768,118.5514,-118.5514,0.0
+sample_51,enhance_low1,recommended auto,7.4447,0.200671,97.3176,-97.3159,0.0113
+sample_51,enhance_low1,confidence auto,11.4138,0.455143,58.7864,-58.3124,0.141
+sample_51,enhance_low1,current fusion manual,7.4447,0.200671,97.3176,-97.3159,0.0065
+sample_51,enhance_low1,synthetic joint manual,7.9692,0.225228,91.7086,-91.7032,0.0083
+sample_51,enhance_low1,real fine-tuned manual,9.5437,0.337744,76.8511,-76.5511,0.0086
+sample_51,enhance_low1,Retinexformer manual,11.4138,0.455143,58.7864,-58.3124,0.1385
+sample_51,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_51,preserve_label,recommended auto,,0.988911,0.7327,0.0016,0.0783
+sample_51,preserve_label,confidence auto,,0.988911,0.7327,0.0016,0.0784
+sample_51,preserve_label,current fusion manual,,0.867924,48.9193,48.9193,0.0062
+sample_51,preserve_label,synthetic joint manual,,0.778045,66.7468,66.7468,0.0083
+sample_51,preserve_label,real fine-tuned manual,,0.834082,38.093,38.093,0.0097
+sample_51,preserve_label,Retinexformer manual,,0.718274,29.9498,11.1949,0.1388
+sample_52,enhance_low1,input,7.3642,0.214063,105.2666,-105.2663,0.0
+sample_52,enhance_low1,recommended auto,12.0484,0.678304,60.8682,-60.7918,0.0103
+sample_52,enhance_low1,confidence auto,18.3556,0.848779,27.8218,-25.4017,0.1279
+sample_52,enhance_low1,current fusion manual,12.0484,0.678304,60.8682,-60.7918,0.0077
+sample_52,enhance_low1,synthetic joint manual,17.7392,0.784276,29.9963,-27.8735,0.0074
+sample_52,enhance_low1,real fine-tuned manual,16.3588,0.739927,33.7881,-30.1395,0.0076
+sample_52,enhance_low1,Retinexformer manual,18.3556,0.848779,27.8218,-25.4017,0.1265
+sample_52,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_52,preserve_label,recommended auto,,0.997036,0.7286,-0.0183,0.0707
+sample_52,preserve_label,confidence auto,,0.997036,0.7286,-0.0183,0.0718
+sample_52,preserve_label,current fusion manual,,0.889887,49.0182,49.0182,0.0059
+sample_52,preserve_label,synthetic joint manual,,0.777795,68.2236,68.223,0.0075
+sample_52,preserve_label,real fine-tuned manual,,0.884805,37.1089,37.1013,0.0073
+sample_52,preserve_label,Retinexformer manual,,0.730276,32.2984,14.2354,0.1257
+sample_55,enhance_low1,input,7.6143,0.122295,94.6239,-94.6223,0.0
+sample_55,enhance_low1,recommended auto,10.7219,0.434095,66.5955,-66.3686,0.0927
+sample_55,enhance_low1,confidence auto,14.1355,0.616835,42.3762,-39.9805,0.1285
+sample_55,enhance_low1,current fusion manual,10.7195,0.421422,66.6688,-66.3767,0.0065
+sample_55,enhance_low1,synthetic joint manual,12.9747,0.465901,52.8287,-51.9875,0.0208
+sample_55,enhance_low1,real fine-tuned manual,12.9817,0.515113,47.527,-39.1948,0.0085
+sample_55,enhance_low1,Retinexformer manual,14.1355,0.616835,42.3762,-39.9805,0.1289
+sample_55,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_55,preserve_label,recommended auto,,0.999321,0.1323,0.0071,0.0814
+sample_55,preserve_label,confidence auto,,0.999321,0.1323,0.0071,0.0724
+sample_55,preserve_label,current fusion manual,,0.828358,48.8812,48.8812,0.006
+sample_55,preserve_label,synthetic joint manual,,0.724728,71.5478,71.5478,0.008
+sample_55,preserve_label,real fine-tuned manual,,0.793966,39.3117,39.3039,0.0075
+sample_55,preserve_label,Retinexformer manual,,0.730654,30.6316,20.4641,0.1264
+sample_56,enhance_low1,input,8.5745,0.331829,87.1033,-87.0178,0.0
+sample_56,enhance_low1,recommended auto,12.5882,0.62494,49.7341,-46.9018,0.0888
+sample_56,enhance_low1,confidence auto,8.5637,0.330438,87.1762,-87.0916,0.0824
+sample_56,enhance_low1,current fusion manual,12.5918,0.625532,49.7256,-46.8893,0.0063
+sample_56,enhance_low1,synthetic joint manual,14.4063,0.663419,41.4041,-26.9625,0.0216
+sample_56,enhance_low1,real fine-tuned manual,11.5519,0.505139,57.3791,-39.499,0.008
+sample_56,enhance_low1,Retinexformer manual,11.906,0.586899,54.2736,-25.5915,0.1364
+sample_56,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_56,preserve_label,recommended auto,,0.998786,0.21,-0.008,0.0758
+sample_56,preserve_label,confidence auto,,0.998786,0.21,-0.008,0.0749
+sample_56,preserve_label,current fusion manual,,0.874828,48.7396,48.7396,0.0062
+sample_56,preserve_label,synthetic joint manual,,0.82282,69.0247,69.0246,0.0083
+sample_56,preserve_label,real fine-tuned manual,,0.849489,40.1587,40.1552,0.0079
+sample_56,preserve_label,Retinexformer manual,,0.754028,32.9781,25.4836,0.1362
+sample_57,enhance_low1,input,6.2445,0.151308,106.7437,-106.7436,0.0
+sample_57,enhance_low1,recommended auto,9.5762,0.520181,73.0022,-72.9539,0.0168
+sample_57,enhance_low1,confidence auto,15.4165,0.826564,37.4399,-35.9325,0.1419
+sample_57,enhance_low1,current fusion manual,9.5762,0.520181,73.0022,-72.9539,0.0067
+sample_57,enhance_low1,synthetic joint manual,13.2906,0.70927,48.4968,-43.5626,0.0202
+sample_57,enhance_low1,real fine-tuned manual,18.5891,0.77821,26.3558,-19.271,0.0084
+sample_57,enhance_low1,Retinexformer manual,15.4165,0.826564,37.4399,-35.9325,0.1454
+sample_57,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_57,preserve_label,recommended auto,,0.997179,0.243,-0.0277,0.0898
+sample_57,preserve_label,confidence auto,,0.997179,0.243,-0.0277,0.0796
+sample_57,preserve_label,current fusion manual,,0.768431,38.8762,38.8762,0.0066
+sample_57,preserve_label,synthetic joint manual,,0.730367,57.7825,57.738,0.0089
+sample_57,preserve_label,real fine-tuned manual,,0.742542,41.2813,41.2453,0.009
+sample_57,preserve_label,Retinexformer manual,,0.642015,50.089,45.837,0.1419
+sample_58,enhance_low1,input,7.2849,0.141174,100.0671,-100.065,0.0
+sample_58,enhance_low1,recommended auto,11.0475,0.539173,64.5553,-64.5397,0.0839
+sample_58,enhance_low1,confidence auto,14.6747,0.678671,40.1653,-38.8679,0.1455
+sample_58,enhance_low1,current fusion manual,11.0511,0.538516,64.5364,-64.5206,0.0063
+sample_58,enhance_low1,synthetic joint manual,14.1922,0.592462,44.7169,-44.1526,0.009
+sample_58,enhance_low1,real fine-tuned manual,11.6096,0.498524,56.1676,-50.5847,0.0082
+sample_58,enhance_low1,Retinexformer manual,14.6747,0.678671,40.1653,-38.8679,0.1446
+sample_58,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_58,preserve_label,recommended auto,,0.999192,0.2873,-0.0001,0.078
+sample_58,preserve_label,confidence auto,,0.999192,0.2873,-0.0001,0.0776
+sample_58,preserve_label,current fusion manual,,0.836523,47.3837,47.3837,0.0061
+sample_58,preserve_label,synthetic joint manual,,0.729338,67.6666,67.6666,0.0092
+sample_58,preserve_label,real fine-tuned manual,,0.818865,36.2656,36.2642,0.0082
+sample_58,preserve_label,Retinexformer manual,,0.663962,32.6617,20.7415,0.1428
+sample_59,enhance_low1,input,7.5649,0.076042,94.5351,-93.8309,0.0
+sample_59,enhance_low1,recommended auto,10.1295,0.326376,71.0729,-69.5585,0.097
+sample_59,enhance_low1,confidence auto,7.5633,0.076463,94.5494,-93.8786,0.0819
+sample_59,enhance_low1,current fusion manual,10.1278,0.321171,71.0808,-69.5545,0.0061
+sample_59,enhance_low1,synthetic joint manual,10.7441,0.28215,68.1832,-65.0756,0.0176
+sample_59,enhance_low1,real fine-tuned manual,11.3559,0.453273,55.3303,-47.8488,0.0088
+sample_59,enhance_low1,Retinexformer manual,11.6113,0.431583,58.6707,-55.4498,0.1352
+sample_59,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_59,preserve_label,recommended auto,,0.998746,0.2362,0.0333,0.076
+sample_59,preserve_label,confidence auto,,0.998746,0.2362,0.0333,0.0769
+sample_59,preserve_label,current fusion manual,,0.835226,49.453,49.453,0.0066
+sample_59,preserve_label,synthetic joint manual,,0.711954,71.393,71.393,0.008
+sample_59,preserve_label,real fine-tuned manual,,0.787153,40.8303,40.8298,0.0079
+sample_59,preserve_label,Retinexformer manual,,0.721411,28.4145,16.0552,0.1339
+sample_60,enhance_low1,input,8.8964,0.066542,80.4733,-80.473,0.0
+sample_60,enhance_low1,recommended auto,10.0753,0.252083,68.0938,-67.8878,0.0881
+sample_60,enhance_low1,confidence auto,10.8061,0.312181,61.7467,-60.5329,0.1314
+sample_60,enhance_low1,current fusion manual,10.0547,0.231325,68.1525,-67.9411,0.0064
+sample_60,enhance_low1,synthetic joint manual,9.7856,0.129502,72.467,-71.4894,0.0217
+sample_60,enhance_low1,real fine-tuned manual,13.0638,0.495391,43.7166,-38.8387,0.0074
+sample_60,enhance_low1,Retinexformer manual,10.8061,0.312181,61.7467,-60.5329,0.1235
+sample_60,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_60,preserve_label,recommended auto,,0.998229,0.2325,0.0147,0.0817
+sample_60,preserve_label,confidence auto,,0.998229,0.2325,0.0147,0.0695
+sample_60,preserve_label,current fusion manual,,0.805444,54.6051,54.6051,0.0067
+sample_60,preserve_label,synthetic joint manual,,0.680089,79.4713,79.4713,0.0078
+sample_60,preserve_label,real fine-tuned manual,,0.755817,46.876,46.876,0.0073
+sample_60,preserve_label,Retinexformer manual,,0.765486,26.857,16.9365,0.1227
+sample_61,enhance_low1,input,6.6904,0.089769,106.3589,-106.358,0.0
+sample_61,enhance_low1,recommended auto,9.4043,0.412447,77.7714,-77.7051,0.0145
+sample_61,enhance_low1,confidence auto,12.9803,0.645121,49.6208,-48.7074,0.1355
+sample_61,enhance_low1,current fusion manual,9.4043,0.412447,77.7714,-77.7051,0.0061
+sample_61,enhance_low1,synthetic joint manual,11.4968,0.473225,63.133,-62.8804,0.016
+sample_61,enhance_low1,real fine-tuned manual,11.8699,0.545528,57.026,-53.0406,0.0074
+sample_61,enhance_low1,Retinexformer manual,12.9803,0.645121,49.6208,-48.7074,0.1254
+sample_61,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_61,preserve_label,recommended auto,,0.991987,0.2816,-0.0024,0.0871
+sample_61,preserve_label,confidence auto,,0.991987,0.2816,-0.0024,0.0712
+sample_61,preserve_label,current fusion manual,,0.856572,47.7388,47.7388,0.0059
+sample_61,preserve_label,synthetic joint manual,,0.771664,68.5165,68.5165,0.0074
+sample_61,preserve_label,real fine-tuned manual,,0.836617,38.8704,38.8522,0.0073
+sample_61,preserve_label,Retinexformer manual,,0.761544,32.421,19.5675,0.1256
+sample_62,enhance_low1,input,6.2728,0.104567,111.5355,-111.5355,0.0
+sample_62,enhance_low1,recommended auto,9.187,0.463897,79.7624,-79.7301,0.0115
+sample_62,enhance_low1,confidence auto,14.9767,0.745291,40.5905,-39.8195,0.146
+sample_62,enhance_low1,current fusion manual,9.187,0.463897,79.7624,-79.7301,0.0063
+sample_62,enhance_low1,synthetic joint manual,12.0112,0.620255,58.2996,-57.5529,0.0085
+sample_62,enhance_low1,real fine-tuned manual,14.4439,0.686868,43.8922,-41.0235,0.0088
+sample_62,enhance_low1,Retinexformer manual,14.9767,0.745291,40.5905,-39.8195,0.144
+sample_62,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_62,preserve_label,recommended auto,,0.998939,0.1317,-0.0227,0.0782
+sample_62,preserve_label,confidence auto,,0.998939,0.1317,-0.0227,0.0785
+sample_62,preserve_label,current fusion manual,,0.848179,45.7999,45.7999,0.0063
+sample_62,preserve_label,synthetic joint manual,,0.779219,66.8688,66.8688,0.0088
+sample_62,preserve_label,real fine-tuned manual,,0.846185,36.9296,36.918,0.0081
+sample_62,preserve_label,Retinexformer manual,,0.71158,36.9257,30.3786,0.1427
+sample_63,enhance_low1,input,16.3117,0.361465,30.2011,-7.7427,0.0
+sample_63,enhance_low1,recommended auto,16.3168,0.361803,30.1951,-7.7698,0.0795
+sample_63,enhance_low1,confidence auto,16.3168,0.361803,30.1951,-7.7698,0.0791
+sample_63,enhance_low1,current fusion manual,14.5518,0.366367,41.0035,37.2636,0.0068
+sample_63,enhance_low1,synthetic joint manual,11.8897,0.358432,59.5609,58.1569,0.0093
+sample_63,enhance_low1,real fine-tuned manual,15.2392,0.362175,36.2692,27.7002,0.0085
+sample_63,enhance_low1,Retinexformer manual,12.9705,0.242022,42.6443,-6.1425,0.1457
+sample_63,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_63,preserve_label,recommended auto,,0.998938,0.3943,-0.0383,0.0786
+sample_63,preserve_label,confidence auto,,0.998938,0.3943,-0.0383,0.0781
+sample_63,preserve_label,current fusion manual,,0.882188,47.8909,47.8909,0.0065
+sample_63,preserve_label,synthetic joint manual,,0.748777,68.612,68.612,0.0089
+sample_63,preserve_label,real fine-tuned manual,,0.863719,37.4872,37.4871,0.0088
+sample_63,preserve_label,Retinexformer manual,,0.753596,24.8972,15.5603,0.1408
+sample_64,enhance_low1,input,8.7012,0.339902,88.0787,-88.0763,0.0
+sample_64,enhance_low1,recommended auto,15.4983,0.704385,38.6685,-38.0307,0.0121
+sample_64,enhance_low1,confidence auto,20.8961,0.745223,19.1478,15.7684,0.1435
+sample_64,enhance_low1,current fusion manual,15.4983,0.704385,38.6685,-38.0307,0.0065
+sample_64,enhance_low1,synthetic joint manual,21.2575,0.739178,19.3509,-15.1401,0.0086
+sample_64,enhance_low1,real fine-tuned manual,15.3141,0.579486,38.2185,-15.783,0.0081
+sample_64,enhance_low1,Retinexformer manual,20.8961,0.745223,19.1478,15.7684,0.1411
+sample_64,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_64,preserve_label,recommended auto,,0.999638,0.1365,-0.0352,0.0792
+sample_64,preserve_label,confidence auto,,0.999638,0.1365,-0.0352,0.0796
+sample_64,preserve_label,current fusion manual,,0.886156,46.8841,46.8841,0.007
+sample_64,preserve_label,synthetic joint manual,,0.811796,68.9441,68.9437,0.009
+sample_64,preserve_label,real fine-tuned manual,,0.867831,37.3414,37.3373,0.0082
+sample_64,preserve_label,Retinexformer manual,,0.845518,20.0867,19.2964,0.1416
+sample_65,enhance_low1,input,9.98,0.49942,75.6435,-75.6408,0.0
+sample_65,enhance_low1,recommended auto,18.829,0.811783,25.9609,-24.2449,0.0102
+sample_65,enhance_low1,confidence auto,9.98,0.49942,75.6435,-75.6408,0.0018
+sample_65,enhance_low1,current fusion manual,18.829,0.811783,25.9609,-24.2449,0.0076
+sample_65,enhance_low1,synthetic joint manual,27.4966,0.810179,8.0011,0.1782,0.009
+sample_65,enhance_low1,real fine-tuned manual,20.0061,0.709267,20.6492,-8.4701,0.0086
+sample_65,enhance_low1,Retinexformer manual,21.1704,0.794549,19.3171,13.7292,0.1437
+sample_65,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_65,preserve_label,recommended auto,,0.999478,0.1109,-0.0301,0.08
+sample_65,preserve_label,confidence auto,,0.999478,0.1109,-0.0301,0.0776
+sample_65,preserve_label,current fusion manual,,0.877781,42.8933,42.8933,0.0075
+sample_65,preserve_label,synthetic joint manual,,0.799873,66.6056,66.6056,0.0082
+sample_65,preserve_label,real fine-tuned manual,,0.869806,34.4579,34.4517,0.0083
+sample_65,preserve_label,Retinexformer manual,,0.860835,37.0618,35.9561,0.1424
+sample_66,enhance_low1,input,14.1103,0.49965,42.6275,-40.329,0.0
+sample_66,enhance_low1,recommended auto,20.6348,0.757617,16.7199,7.0196,0.0851
+sample_66,enhance_low1,confidence auto,14.0949,0.493036,42.7047,-40.4151,0.0798
+sample_66,enhance_low1,current fusion manual,20.6487,0.761554,16.6622,7.0624,0.0064
+sample_66,enhance_low1,synthetic joint manual,15.7538,0.603434,36.6624,33.4485,0.009
+sample_66,enhance_low1,real fine-tuned manual,17.962,0.581363,23.9643,-3.4516,0.0085
+sample_66,enhance_low1,Retinexformer manual,18.4954,0.62921,21.6375,-6.1674,0.142
+sample_66,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_66,preserve_label,recommended auto,,0.998463,0.7019,-0.0312,0.0781
+sample_66,preserve_label,confidence auto,,0.998463,0.7019,-0.0312,0.0791
+sample_66,preserve_label,current fusion manual,,0.795927,49.6619,49.6619,0.0062
+sample_66,preserve_label,synthetic joint manual,,0.615875,74.7099,74.7088,0.0094
+sample_66,preserve_label,real fine-tuned manual,,0.790081,35.9354,35.9257,0.0085
+sample_66,preserve_label,Retinexformer manual,,0.766875,24.3461,14.7042,0.1408
+sample_67,enhance_low1,input,13.773,0.566809,46.5899,-44.3657,0.0
+sample_67,enhance_low1,recommended auto,13.772,0.566734,46.603,-44.3857,0.0785
+sample_67,enhance_low1,confidence auto,13.772,0.566734,46.603,-44.3857,0.0799
+sample_67,enhance_low1,current fusion manual,22.516,0.782345,11.9776,4.2664,0.0062
+sample_67,enhance_low1,synthetic joint manual,16.3856,0.696524,34.8442,32.9738,0.0083
+sample_67,enhance_low1,real fine-tuned manual,19.7314,0.689952,19.8728,-6.4438,0.0085
+sample_67,enhance_low1,Retinexformer manual,14.54,0.559813,41.8956,-28.6398,0.141
+sample_67,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_67,preserve_label,recommended auto,,0.999418,0.2147,-0.003,0.078
+sample_67,preserve_label,confidence auto,,0.999418,0.2147,-0.003,0.0785
+sample_67,preserve_label,current fusion manual,,0.877867,48.6117,48.6117,0.0062
+sample_67,preserve_label,synthetic joint manual,,0.799114,67.0167,67.0166,0.0084
+sample_67,preserve_label,real fine-tuned manual,,0.85778,37.8782,37.8781,0.0081
+sample_67,preserve_label,Retinexformer manual,,0.763715,29.3489,5.9157,0.1431
+sample_68,enhance_low1,input,6.9401,0.220269,108.2853,-108.2851,0.0
+sample_68,enhance_low1,recommended auto,10.0334,0.489107,71.7922,-71.7783,0.0197
+sample_68,enhance_low1,confidence auto,12.1546,0.636372,56.55,-12.2742,0.162
+sample_68,enhance_low1,current fusion manual,10.0334,0.489107,71.7922,-71.7783,0.0067
+sample_68,enhance_low1,synthetic joint manual,12.7142,0.599006,45.3825,-43.9622,0.0248
+sample_68,enhance_low1,real fine-tuned manual,11.0248,0.554131,61.7124,-26.7732,0.0091
+sample_68,enhance_low1,Retinexformer manual,12.1546,0.636372,56.55,-12.2742,0.1551
+sample_68,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_68,preserve_label,recommended auto,,0.998992,0.1938,-0.0396,0.093
+sample_68,preserve_label,confidence auto,,0.998992,0.1938,-0.0396,0.0836
+sample_68,preserve_label,current fusion manual,,0.896147,48.0269,48.0269,0.0067
+sample_68,preserve_label,synthetic joint manual,,0.859431,68.2695,68.2695,0.009
+sample_68,preserve_label,real fine-tuned manual,,0.886188,37.6657,37.6607,0.009
+sample_68,preserve_label,Retinexformer manual,,0.823104,33.367,30.6474,0.1541
+sample_69,enhance_low1,input,14.914,0.635275,40.9245,-38.4543,0.0
+sample_69,enhance_low1,recommended auto,14.9091,0.634425,40.9482,-38.4806,0.0796
+sample_69,enhance_low1,confidence auto,14.9091,0.634425,40.9482,-38.4806,0.0783
+sample_69,enhance_low1,current fusion manual,22.4688,0.843395,13.4256,9.6941,0.0062
+sample_69,enhance_low1,synthetic joint manual,15.5936,0.729112,38.7681,38.0532,0.0096
+sample_69,enhance_low1,real fine-tuned manual,20.4447,0.73312,18.0479,-1.874,0.0088
+sample_69,enhance_low1,Retinexformer manual,15.3426,0.610204,37.0455,-19.8318,0.1424
+sample_69,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_69,preserve_label,recommended auto,,0.99945,0.2344,-0.0085,0.0781
+sample_69,preserve_label,confidence auto,,0.99945,0.2344,-0.0085,0.0783
+sample_69,preserve_label,current fusion manual,,0.872527,48.8093,48.8093,0.0062
+sample_69,preserve_label,synthetic joint manual,,0.775836,69.088,69.088,0.0085
+sample_69,preserve_label,real fine-tuned manual,,0.85673,37.5044,37.5035,0.0085
+sample_69,preserve_label,Retinexformer manual,,0.786554,28.2511,12.0668,0.1423
+sample_75,enhance_low1,input,10.243,0.322717,72.3748,-72.2123,0.0
+sample_75,enhance_low1,recommended auto,17.0113,0.753786,32.3643,-31.6702,0.0934
+sample_75,enhance_low1,confidence auto,10.2345,0.319006,72.4257,-72.2581,0.0804
+sample_75,enhance_low1,current fusion manual,17.0215,0.760963,32.3719,-31.6465,0.0063
+sample_75,enhance_low1,synthetic joint manual,23.5773,0.648587,13.5526,-6.5057,0.0218
+sample_75,enhance_low1,real fine-tuned manual,14.1279,0.521986,41.7178,-33.9895,0.0079
+sample_75,enhance_low1,Retinexformer manual,11.9726,0.451126,53.4069,-46.7441,0.1264
+sample_75,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_75,preserve_label,recommended auto,,0.994701,0.5402,-0.0297,0.0729
+sample_75,preserve_label,confidence auto,,0.994701,0.5402,-0.0297,0.0725
+sample_75,preserve_label,current fusion manual,,0.852273,49.2089,49.2089,0.0069
+sample_75,preserve_label,synthetic joint manual,,0.758494,67.3246,67.3246,0.0076
+sample_75,preserve_label,real fine-tuned manual,,0.803574,39.5215,39.5169,0.0074
+sample_75,preserve_label,Retinexformer manual,,0.682059,36.3294,2.9509,0.1259
+sample_76,enhance_low1,input,10.9022,0.616111,63.743,-33.7805,0.0
+sample_76,enhance_low1,recommended auto,10.8997,0.61424,63.7636,-33.7724,0.079
+sample_76,enhance_low1,confidence auto,10.8997,0.61424,63.7636,-33.7724,0.0793
+sample_76,enhance_low1,current fusion manual,14.0108,0.773254,42.5352,9.3886,0.0071
+sample_76,enhance_low1,synthetic joint manual,13.5698,0.671677,39.5931,30.4061,0.0082
+sample_76,enhance_low1,real fine-tuned manual,13.4066,0.690265,46.0337,1.0172,0.0084
+sample_76,enhance_low1,Retinexformer manual,8.6024,0.354674,80.6269,-49.9911,0.1449
+sample_76,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_76,preserve_label,recommended auto,,0.999004,0.2949,0.0175,0.079
+sample_76,preserve_label,confidence auto,,0.999004,0.2949,0.0175,0.0793
+sample_76,preserve_label,current fusion manual,,0.900081,45.6304,45.6304,0.0068
+sample_76,preserve_label,synthetic joint manual,,0.851034,61.3982,61.3982,0.0082
+sample_76,preserve_label,real fine-tuned manual,,0.889178,35.397,35.3963,0.0084
+sample_76,preserve_label,Retinexformer manual,,0.668529,39.1146,15.6682,0.1399
+sample_77,enhance_low1,input,5.6393,0.065114,127.1532,-127.0703,0.0
+sample_77,enhance_low1,recommended auto,7.1813,0.230366,106.4465,-106.3626,0.0205
+sample_77,enhance_low1,confidence auto,8.152,0.31437,92.8144,-91.5157,0.1361
+sample_77,enhance_low1,current fusion manual,7.1813,0.230366,106.4465,-106.3626,0.0067
+sample_77,enhance_low1,synthetic joint manual,7.02,0.209248,106.1363,-105.806,0.0233
+sample_77,enhance_low1,real fine-tuned manual,8.9821,0.306157,82.8432,-81.9747,0.0083
+sample_77,enhance_low1,Retinexformer manual,8.152,0.31437,92.8144,-91.5157,0.1347
+sample_77,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_77,preserve_label,recommended auto,,0.9995,0.1703,0.0057,0.0886
+sample_77,preserve_label,confidence auto,,0.9995,0.1703,0.0057,0.0777
+sample_77,preserve_label,current fusion manual,,0.897581,46.8233,46.8233,0.006
+sample_77,preserve_label,synthetic joint manual,,0.855242,63.6907,63.6907,0.0078
+sample_77,preserve_label,real fine-tuned manual,,0.892368,34.7916,34.791,0.008
+sample_77,preserve_label,Retinexformer manual,,0.706795,32.8212,17.6653,0.1342
+sample_78,enhance_low1,input,8.1347,0.2754,87.103,-87.1027,0.0
+sample_78,enhance_low1,recommended auto,10.1629,0.433142,69.6942,-58.6804,0.0858
+sample_78,enhance_low1,confidence auto,8.1244,0.274514,87.1752,-87.1748,0.0956
+sample_78,enhance_low1,current fusion manual,10.1666,0.434252,69.6908,-58.6746,0.0066
+sample_78,enhance_low1,synthetic joint manual,9.751,0.381899,76.3479,-48.489,0.0088
+sample_78,enhance_low1,real fine-tuned manual,11.4853,0.509502,59.7805,-28.5951,0.0084
+sample_78,enhance_low1,Retinexformer manual,10.2398,0.448564,72.0709,-43.7469,0.1374
+sample_78,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_78,preserve_label,recommended auto,,0.998063,0.3717,-0.0148,0.0784
+sample_78,preserve_label,confidence auto,,0.998063,0.3717,-0.0148,0.078
+sample_78,preserve_label,current fusion manual,,0.890979,49.1157,49.1157,0.0067
+sample_78,preserve_label,synthetic joint manual,,0.831551,69.2445,69.2445,0.009
+sample_78,preserve_label,real fine-tuned manual,,0.873656,39.1014,39.1014,0.0099
+sample_78,preserve_label,Retinexformer manual,,0.775229,28.4237,22.3618,0.1561
+sample_79,enhance_low1,input,8.501,0.393646,85.3694,-85.2541,0.0
+sample_79,enhance_low1,recommended auto,12.5881,0.680303,50.4957,-42.407,0.0861
+sample_79,enhance_low1,confidence auto,8.4923,0.391327,85.4351,-85.318,0.0787
+sample_79,enhance_low1,current fusion manual,12.5933,0.684979,50.4617,-42.3774,0.0061
+sample_79,enhance_low1,synthetic joint manual,14.4303,0.690472,42.0505,-18.0582,0.0082
+sample_79,enhance_low1,real fine-tuned manual,11.6407,0.54729,55.3207,-40.7669,0.0081
+sample_79,enhance_low1,Retinexformer manual,10.3917,0.477699,68.6296,-45.7255,0.1417
+sample_79,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_79,preserve_label,recommended auto,,0.99751,0.3581,-0.0124,0.0775
+sample_79,preserve_label,confidence auto,,0.99751,0.3581,-0.0124,0.1011
+sample_79,preserve_label,current fusion manual,,0.894339,47.1319,47.1319,0.007
+sample_79,preserve_label,synthetic joint manual,,0.844663,65.6068,65.6068,0.0092
+sample_79,preserve_label,real fine-tuned manual,,0.881883,36.6401,36.6392,0.0101
+sample_79,preserve_label,Retinexformer manual,,0.72747,33.6078,22.5721,0.1537
+sample_100,enhance_low1,input,8.0692,0.307599,97.1269,-97.1268,0.0
+sample_100,enhance_low1,recommended auto,14.2897,0.798185,46.3117,-46.1862,0.0104
+sample_100,enhance_low1,confidence auto,27.377,0.904873,8.8645,1.4492,0.14
+sample_100,enhance_low1,current fusion manual,14.2897,0.798185,46.3117,-46.1862,0.0063
+sample_100,enhance_low1,synthetic joint manual,21.4511,0.85708,17.7909,-14.885,0.0082
+sample_100,enhance_low1,real fine-tuned manual,23.7983,0.878677,11.1916,2.7427,0.0083
+sample_100,enhance_low1,Retinexformer manual,27.377,0.904873,8.8645,1.4492,0.1398
+sample_100,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_100,preserve_label,recommended auto,,0.998764,0.2264,-0.0098,0.0786
+sample_100,preserve_label,confidence auto,,0.998764,0.2264,-0.0098,0.0776
+sample_100,preserve_label,current fusion manual,,0.891468,49.9609,49.9609,0.006
+sample_100,preserve_label,synthetic joint manual,,0.836716,70.0855,70.0855,0.0086
+sample_100,preserve_label,real fine-tuned manual,,0.837827,43.0334,43.0325,0.0082
+sample_100,preserve_label,Retinexformer manual,,0.775097,20.7761,17.9302,0.1393
+sample_101,enhance_low1,input,10.8178,0.521255,71.0279,-71.0249,0.0
+sample_101,enhance_low1,recommended auto,20.1416,0.918037,23.3016,-23.1687,0.0851
+sample_101,enhance_low1,confidence auto,10.8141,0.519562,71.0594,-71.0557,0.0794
+sample_101,enhance_low1,current fusion manual,20.1492,0.920242,23.2846,-23.1506,0.0062
+sample_101,enhance_low1,synthetic joint manual,26.098,0.889794,9.6199,7.7574,0.0092
+sample_101,enhance_low1,real fine-tuned manual,16.8889,0.707241,32.4604,-30.7891,0.0085
+sample_101,enhance_low1,Retinexformer manual,15.9503,0.749342,30.2867,-29.2978,0.14
+sample_101,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_101,preserve_label,recommended auto,,0.999335,0.0725,-0.0028,0.0783
+sample_101,preserve_label,confidence auto,,0.999335,0.0725,-0.0028,0.0766
+sample_101,preserve_label,current fusion manual,,0.895693,45.1644,45.1644,0.0062
+sample_101,preserve_label,synthetic joint manual,,0.850139,62.7062,62.7062,0.0081
+sample_101,preserve_label,real fine-tuned manual,,0.867546,38.1736,38.1734,0.0084
+sample_101,preserve_label,Retinexformer manual,,0.782849,23.691,5.7418,0.1383
+sample_102,enhance_low1,input,21.3677,0.836932,18.0348,-13.8043,0.0
+sample_102,enhance_low1,recommended auto,21.363,0.836629,18.0566,-13.8328,0.0798
+sample_102,enhance_low1,confidence auto,21.363,0.836629,18.0566,-13.8328,0.0778
+sample_102,enhance_low1,current fusion manual,17.8959,0.886291,31.8316,31.7412,0.0061
+sample_102,enhance_low1,synthetic joint manual,12.6102,0.788466,58.9564,58.9351,0.0085
+sample_102,enhance_low1,real fine-tuned manual,18.9008,0.847141,26.2978,25.2001,0.009
+sample_102,enhance_low1,Retinexformer manual,14.0109,0.729719,44.5155,18.1355,0.1415
+sample_102,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_102,preserve_label,recommended auto,,0.999002,0.1044,-0.0414,0.0778
+sample_102,preserve_label,confidence auto,,0.999002,0.1044,-0.0414,0.0773
+sample_102,preserve_label,current fusion manual,,0.885815,47.8479,47.8479,0.006
+sample_102,preserve_label,synthetic joint manual,,0.823721,70.7295,70.7295,0.008
+sample_102,preserve_label,real fine-tuned manual,,0.854423,41.585,41.5849,0.0083
+sample_102,preserve_label,Retinexformer manual,,0.852187,38.9835,35.1856,0.1384
+sample_103,enhance_low1,input,18.082,0.781374,28.7304,-27.8592,0.0
+sample_103,enhance_low1,recommended auto,18.0772,0.780786,28.753,-27.8825,0.0798
+sample_103,enhance_low1,confidence auto,18.0772,0.780786,28.753,-27.8825,0.0775
+sample_103,enhance_low1,current fusion manual,21.9651,0.92831,19.6196,19.5632,0.0064
+sample_103,enhance_low1,synthetic joint manual,14.0118,0.8141,49.9938,49.9908,0.0083
+sample_103,enhance_low1,real fine-tuned manual,22.2758,0.869736,15.9507,13.6488,0.0085
+sample_103,enhance_low1,Retinexformer manual,15.53,0.738653,39.4254,2.9595,0.1386
+sample_103,preserve_label,input,,1.0,0.0,0.0,0.0
+sample_103,preserve_label,recommended auto,,0.999264,0.0699,-0.0188,0.0772
+sample_103,preserve_label,confidence auto,,0.999264,0.0699,-0.0188,0.0764
+sample_103,preserve_label,current fusion manual,,0.882658,48.3958,48.3958,0.0062
+sample_103,preserve_label,synthetic joint manual,,0.824178,70.9424,70.9424,0.0083
+sample_103,preserve_label,real fine-tuned manual,,0.851154,42.0357,42.0357,0.0089
+sample_103,preserve_label,Retinexformer manual,,0.85425,34.5816,29.7123,0.1388

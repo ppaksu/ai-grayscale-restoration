@@ -1,0 +1,122 @@
+{
+  "lowlight": {
+    "C histogram": {
+      "psnr_db": 6.185,
+      "ssim": 0.2028,
+      "niqe": 13.5424,
+      "seconds": 0.012
+    },
+    "CLAHE": {
+      "psnr_db": 19.6738,
+      "ssim": 0.7169,
+      "niqe": 10.7986,
+      "seconds": 0.0001
+    },
+    "Zero-DCE": {
+      "psnr_db": 24.8605,
+      "ssim": 0.7413,
+      "niqe": 11.1566,
+      "seconds": 0.0085
+    },
+    "adaptive": {
+      "psnr_db": 20.3668,
+      "ssim": 0.7751,
+      "niqe": 9.9184,
+      "seconds": 0.005
+    },
+    "fusion": {
+      "psnr_db": 27.4184,
+      "ssim": 0.7941,
+      "niqe": 12.7969,
+      "seconds": 0.0047
+    },
+    "gamma": {
+      "psnr_db": 27.4184,
+      "ssim": 0.7941,
+      "niqe": 12.7973,
+      "seconds": 0.0001
+    },
+    "input": {
+      "psnr_db": 17.3915,
+      "ssim": 0.4046,
+      "niqe": 13.9241,
+      "seconds": 0.0
+    }
+  },
+  "noise": {
+    "BM3D": {
+      "psnr_db": 34.177,
+      "ssim": 0.8548,
+      "niqe": 12.4604,
+      "seconds": 0.5063
+    },
+    "C mean 21": {
+      "psnr_db": 25.9442,
+      "ssim": 0.6547,
+      "niqe": 24.589,
+      "seconds": 0.0091
+    },
+    "DnCNN": {
+      "psnr_db": 33.3104,
+      "ssim": 0.8177,
+      "niqe": 9.0742,
+      "seconds": 0.0231
+    },
+    "Ultra 50/50": {
+      "psnr_db": 33.9983,
+      "ssim": 0.8424,
+      "niqe": 8.6737,
+      "seconds": 0.4908
+    },
+    "adaptive": {
+      "psnr_db": 33.652,
+      "ssim": 0.8253,
+      "niqe": 9.7463,
+      "seconds": 0.0132
+    },
+    "bilateral": {
+      "psnr_db": 25.9326,
+      "ssim": 0.3863,
+      "niqe": 18.3262,
+      "seconds": 0.0001
+    },
+    "fusion": {
+      "psnr_db": 33.3101,
+      "ssim": 0.8177,
+      "niqe": 9.0626,
+      "seconds": 0.0138
+    },
+    "input": {
+      "psnr_db": 21.6037,
+      "ssim": 0.1865,
+      "niqe": 34.3172,
+      "seconds": 0.0
+    }
+  },
+  "upscale": {
+    "C bilinear": {
+      "psnr_db": 34.8058,
+      "ssim": 0.8465,
+      "niqe": 9.7895,
+      "seconds": 0.0122
+    },
+    "EDSR": {
+      "psnr_db": 35.6956,
+      "ssim": 0.8702,
+      "niqe": 8.2458,
+      "seconds": 0.0166
+    },
+    "Real-ESRGAN": {
+      "psnr_db": 31.3102,
+      "ssim": 0.771,
+      "niqe": 7.904,
+      "seconds": 0.0495
+    },
+    "bicubic": {
+      "psnr_db": 35.3089,
+      "ssim": 0.8585,
+      "niqe": 7.9884,
+      "seconds": 0.0001
+    }
+  }
+}

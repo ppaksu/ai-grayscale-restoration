@@ -1,0 +1,16 @@
+scene,method,mae_from_original,mean_brightness_change
+Public Square,synthetic joint,21.6824,21.6824
+Public Square,real fine-tuned,20.2254,20.2254
+Public Square,Retinexformer gray-adapted,207.7618,-207.7618
+moon,synthetic joint,81.4034,81.4034
+moon,real fine-tuned,63.7789,63.7789
+moon,Retinexformer gray-adapted,40.7513,36.9063
+gravel,synthetic joint,69.8781,69.8781
+gravel,real fine-tuned,35.7165,35.7165
+gravel,Retinexformer gray-adapted,17.8795,15.8488
+rocket,synthetic joint,86.8741,86.8741
+rocket,real fine-tuned,113.7721,113.7721
+rocket,Retinexformer gray-adapted,56.8502,56.8502
+horse,synthetic joint,2.2026,2.2026
+horse,real fine-tuned,29.6306,29.6306
+horse,Retinexformer gray-adapted,64.6537,-62.685

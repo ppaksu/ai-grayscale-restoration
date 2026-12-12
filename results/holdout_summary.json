@@ -1,0 +1,52 @@
+{
+  "lowlight": {
+    "quality": {
+      "psnr_db": 22.1466,
+      "ssim": 0.9448
+    },
+    "recommended": {
+      "psnr_db": 22.1466,
+      "ssim": 0.9448
+    },
+    "adaptive": {
+      "psnr_db": 24.6984,
+      "ssim": 0.9599
+    }
+  },
+  "noise": {
+    "quality": {
+      "psnr_db": 33.3288,
+      "ssim": 0.8438
+    },
+    "recommended": {
+      "psnr_db": 33.3357,
+      "ssim": 0.8425
+    },
+    "adaptive": {
+      "psnr_db": 33.3357,
+      "ssim": 0.8425
+    }
+  },
+  "combined": {
+    "fast": {
+      "psnr_db": 22.0121,
+      "ssim": 0.7568
+    },
+    "quality": {
+      "psnr_db": 21.0554,
+      "ssim": 0.7517
+    },
+    "recommended": {
+      "psnr_db": 21.0554,
+      "ssim": 0.7517
+    },
+    "adaptive": {
+      "psnr_db": 27.7136,
+      "ssim": 0.7297
+    },
+    "ultra": {
+      "psnr_db": 21.2054,
+      "ssim": 0.7488
+    }
+  }
+}

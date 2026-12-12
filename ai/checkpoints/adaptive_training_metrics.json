@@ -1,0 +1,45 @@
+{
+  "sources": {
+    "training": [
+      "Pentagon",
+      "Snow"
+    ],
+    "validation": [
+      "Lena"
+    ]
+  },
+  "seed": 20261211,
+  "epochs": 30,
+  "noise": {
+    "best_epoch": 30,
+    "validation_mae": 3.6720342142507434,
+    "candidate_mae": [
+      13.811793364584446,
+      10.476330444216728,
+      3.673246270045638
+    ],
+    "mean_weights": [
+      0.0033087539486587048,
+      0.0027302755042910576,
+      0.993960976600647
+    ],
+    "mean_abs_residual": 0.0013571435556514189,
+    "validation_count": 120
+  },
+  "lowlight": {
+    "best_epoch": 25,
+    "validation_mae": 17.698016718029976,
+    "candidate_mae": [
+      69.81153354048729,
+      25.75982093811035,
+      44.15008172392845
+    ],
+    "mean_weights": [
+      0.4517527222633362,
+      0.3876989781856537,
+      0.16054832935333252
+    ],
+    "mean_abs_residual": 0.1872894261032343,
+    "validation_count": 120
+  }
+}

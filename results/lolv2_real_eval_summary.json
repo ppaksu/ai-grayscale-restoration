@@ -1,0 +1,68 @@
+{
+  "description": "LOL-v2 Real complete 100-pair test split converted to PIL grayscale; not official RGB scores",
+  "mirror": "https://huggingface.co/datasets/okhater/lolv2-real",
+  "source_manifest": "data/generated/LOLv2_Real/manifest.json",
+  "split_sha256": "2e379ee9530447920c9237017b116e4ac72ac79f3568b985b15626c95d5eb9ae",
+  "test_count": 100,
+  "independent_gt_groups": 43,
+  "checkpoint_selection_used_test": false,
+  "method_comparison_has_been_inspected_before": true,
+  "results": {
+    "input": {
+      "psnr_db": 9.7731,
+      "ssim": 0.2067,
+      "mae": 80.0085,
+      "brightness_error": -80.0082,
+      "seconds": 0.0,
+      "scene_mean_psnr_db": 9.8744
+    },
+    "gamma": {
+      "psnr_db": 16.2803,
+      "ssim": 0.6968,
+      "mae": 39.9784,
+      "brightness_error": -39.7296,
+      "seconds": 0.0002,
+      "scene_mean_psnr_db": 16.5661
+    },
+    "current fusion": {
+      "psnr_db": 16.2803,
+      "ssim": 0.6968,
+      "mae": 39.9784,
+      "brightness_error": -39.7296,
+      "seconds": 0.0107,
+      "scene_mean_psnr_db": 16.5661
+    },
+    "confidence auto": {
+      "psnr_db": 23.1541,
+      "ssim": 0.8626,
+      "mae": 18.1812,
+      "brightness_error": 3.8982,
+      "seconds": 0.1979,
+      "scene_mean_psnr_db": 23.4027
+    },
+    "synthetic joint": {
+      "psnr_db": 20.4467,
+      "ssim": 0.7944,
+      "mae": 24.4535,
+      "brightness_error": -11.8016,
+      "seconds": 0.0122,
+      "scene_mean_psnr_db": 20.8017
+    },
+    "real fine-tuned": {
+      "psnr_db": 19.918,
+      "ssim": 0.8037,
+      "mae": 26.4664,
+      "brightness_error": 17.3742,
+      "seconds": 0.0118,
+      "scene_mean_psnr_db": 19.9221
+    },
+    "Retinexformer gray-adapted": {
+      "psnr_db": 23.1541,
+      "ssim": 0.8626,
+      "mae": 18.1812,
+      "brightness_error": 3.8982,
+      "seconds": 0.192,
+      "scene_mean_psnr_db": 23.4027
+    }
+  }
+}

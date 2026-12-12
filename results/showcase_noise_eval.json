@@ -1,0 +1,20 @@
+{
+  "sample": "skimage.data.camera()[128:384,128:384]",
+  "degradation": "Gaussian sigma=25; RNG seed 20261211; rounded and clipped to uint8",
+  "data_range": 255,
+  "methods": {
+    "noisy_input": {
+      "psnr_db": 20.7382,
+      "ssim": 0.3951
+    },
+    "c_mean_21": {
+      "psnr_db": 18.388,
+      "ssim": 0.4108
+    },
+    "recommended_ai": {
+      "psnr_db": 29.3552,
+      "ssim": 0.7759
+    }
+  },
+  "ai_minus_c_psnr_db": 10.9672
+}

@@ -1,0 +1,16 @@
+{
+  "description": "PIL grayscale mean brightness per unique GT-hash scene; descriptive audit only",
+  "train_scenes": 599,
+  "test_scenes": 43,
+  "train_gt_mean": 115.2182,
+  "test_gt_mean": 94.1059,
+  "gt_difference": -21.1123,
+  "gt_relative_difference_percent": -18.32,
+  "gt_difference_bootstrap_95": [
+    -27.1037,
+    -14.889
+  ],
+  "train_low_mean": 14.8132,
+  "test_low_mean": 15.5857,
+  "low_relative_difference_percent": 5.21
+}

@@ -1,0 +1,105 @@
+{
+  "description": "SICE 47 test scenes, pinned low1 and label; PIL grayscale and 512-pixel long side; nonofficial scores",
+  "source_mirror": "https://huggingface.co/datasets/okhater/SICE/tree/1a65a70ad5ae9feef5f8402dfa42347652ce1f2c",
+  "revision": "1a65a70ad5ae9feef5f8402dfa42347652ce1f2c",
+  "scene_count": 47,
+  "results": {
+    "enhance_low1": {
+      "input": {
+        "psnr_db": 9.0701,
+        "ssim": 0.288,
+        "mae": 88.4773,
+        "brightness_error": -87.0731,
+        "seconds": 0.0
+      },
+      "recommended auto": {
+        "psnr_db": 13.1096,
+        "ssim": 0.6091,
+        "mae": 55.6312,
+        "brightness_error": -53.1366,
+        "seconds": 0.0484
+      },
+      "confidence auto": {
+        "psnr_db": 16.0767,
+        "ssim": 0.6252,
+        "mae": 44.2115,
+        "brightness_error": -37.2943,
+        "seconds": 0.1361
+      },
+      "current fusion manual": {
+        "psnr_db": 13.4949,
+        "ssim": 0.6253,
+        "mae": 54.1859,
+        "brightness_error": -47.2166,
+        "seconds": 0.0066
+      },
+      "synthetic joint manual": {
+        "psnr_db": 16.4401,
+        "ssim": 0.6497,
+        "mae": 40.6114,
+        "brightness_error": -23.7288,
+        "seconds": 0.0135
+      },
+      "real fine-tuned manual": {
+        "psnr_db": 16.318,
+        "ssim": 0.643,
+        "mae": 37.9457,
+        "brightness_error": -22.9257,
+        "seconds": 0.0087
+      },
+      "Retinexformer manual": {
+        "psnr_db": 16.8769,
+        "ssim": 0.6639,
+        "mae": 38.1591,
+        "brightness_error": -24.7586,
+        "seconds": 0.1421
+      }
+    },
+    "preserve_label": {
+      "input": {
+        "ssim": 1.0,
+        "mae": 0.0,
+        "brightness_error": 0.0,
+        "seconds": 0.0
+      },
+      "recommended auto": {
+        "ssim": 0.9957,
+        "mae": 1.519,
+        "brightness_error": 1.2019,
+        "seconds": 0.0804
+      },
+      "confidence auto": {
+        "ssim": 0.998,
+        "mae": 0.3026,
+        "brightness_error": -0.0145,
+        "seconds": 0.0772
+      },
+      "current fusion manual": {
+        "ssim": 0.8709,
+        "mae": 48.3649,
+        "brightness_error": 48.3649,
+        "seconds": 0.0065
+      },
+      "synthetic joint manual": {
+        "ssim": 0.7933,
+        "mae": 68.9365,
+        "brightness_error": 68.9355,
+        "seconds": 0.0085
+      },
+      "real fine-tuned manual": {
+        "ssim": 0.8425,
+        "mae": 40.1581,
+        "brightness_error": 40.1542,
+        "seconds": 0.0085
+      },
+      "Retinexformer manual": {
+        "ssim": 0.7537,
+        "mae": 31.3318,
+        "brightness_error": 20.3008,
+        "seconds": 0.1416
+      }
+    }
+  },
+  "confidence_threshold_selected_from": "LOL-v2 Real Train-held-out validation labels",
+  "routing_revised_after_initial_sice_inspection": true
+}

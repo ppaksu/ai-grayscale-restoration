@@ -1,0 +1,46 @@
+{
+  "sources": {
+    "train": [
+      "Pentagon",
+      "Snow"
+    ],
+    "validation": [
+      "Lena"
+    ]
+  },
+  "seed": 20261211,
+  "epochs": 20,
+  "diagnosis": {
+    "validation_accuracy_dark": 0.9333333373069763,
+    "validation_accuracy_noise": 0.8083333373069763,
+    "validation_count": 120
+  },
+  "fusion_noise": {
+    "validation_mae": 3.0670194374397397,
+    "candidate_mae": [
+      11.14769646897912,
+      8.5917161218822,
+      3.0670144502073526
+    ],
+    "mean_weights": [
+      4.9608905783316e-07,
+      3.3643700589891523e-06,
+      0.9999961853027344
+    ],
+    "validation_count": 120
+  },
+  "fusion_lowlight": {
+    "validation_mae": 26.801200658082962,
+    "candidate_mae": [
+      74.91135388612747,
+      26.801128461956978,
+      48.21722388267517
+    ],
+    "mean_weights": [
+      1.765319325386372e-06,
+      0.9999922513961792,
+      6.03077342020697e-06
+    ],
+    "validation_count": 120
+  }
+}

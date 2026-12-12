@@ -1,0 +1,4 @@
+*.raw binary
+*.png binary
+*.pth binary
+*.pt binary
