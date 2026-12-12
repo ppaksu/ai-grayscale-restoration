@@ -17,7 +17,7 @@ AI 설계 프로젝트
 제출 마감: 2026년 12월 13일
 발표 예정: 2026년 12월 14일
 
-[공개 저장소와 재현 자료](https://github.com/ppaksu/ai-grayscale-restoration)
+[GitHub: github.com/ppaksu/ai-grayscale-restoration](https://github.com/ppaksu/ai-grayscale-restoration)
 
 작성 기준: 2026년 12월 12일까지 확인한 코드와 실험 결과. 별도 지정 보고서 양식 없이 평가표의 10개 항목에 맞춰 구성함.
 
@@ -214,7 +214,7 @@ AI가 작성한 코드를 실행 결과와 무관하게 채택하지 않았다. 
 
 별도 지정 양식이 없다는 팀 확인에 따라 평가표 순서로 보고서를 구성했다. 발표 PDF, 실행 코드, 평가 원시 수치, 모델 출처, 실패 분석을 공개 저장소에 연결한다. 보고서와 발표의 핵심 수치는 동일한 요약 JSON을 사용한다.
 
-[공개 저장소](https://github.com/ppaksu/ai-grayscale-restoration)
+[GitHub: github.com/ppaksu/ai-grayscale-restoration](https://github.com/ppaksu/ai-grayscale-restoration)
 
 | 산출물 | 경로 | 용도 |
 |---|---|---|
